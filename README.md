@@ -6,7 +6,7 @@
 
 <a href="https://mosaddik.dev"><img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2000&pause=3000&color=E0DFF1&center=true&repeat=false&width=600&height=60&lines=Greetings%2C+wanderer!+I'm+Mosaddik!" alt="Greetings, wanderer! I'm Mosaddik!" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=24&duration=2500&pause=1200&color=A5B4FC&center=true&vCenter=true&repeat=true&width=700&height=45&lines=AI+%26+Automation+Engineer;Adding+AI+to+websites+you+already+have;Free+tools+at+tools.mosaddik.dev;Next.js+%C2%B7+TypeScript+%C2%B7+Wix+Velo" alt="AI & Automation Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=24&duration=2500&pause=1200&color=A5B4FC&center=true&vCenter=true&repeat=true&width=700&height=45&lines=AI+%26+Automation+Engineer;Adding+AI+to+websites+you+already+have;Free+tools+and+Bangla+programming+books;Next.js+%C2%B7+TypeScript+%C2%B7+Wix+Velo" alt="AI & Automation Engineer" />
 
 [![Website](https://www.shieldcn.dev/badge/Website-mosaddik.dev-6366f1.svg?logo=ri%3ALuLink&variant=branded&size=sm)](https://mosaddik.dev) [![LinkedIn](https://www.shieldcn.dev/badge/LinkedIn-%40mosaddikdev-0A66C2.svg?logo=linkedin&variant=branded&size=sm)](https://www.linkedin.com/in/mosaddikdev) [![X](https://www.shieldcn.dev/badge/X-%40mosaddikdev-000000.svg?logo=x&variant=branded&size=sm)](https://x.com/mosaddikdev) [![Dev.to](https://www.shieldcn.dev/badge/Dev.to-%40mosaddik--dev-0A0A0A.svg?logo=devdotto&variant=branded&size=sm)](https://dev.to/mosaddik-dev)
 
@@ -23,7 +23,8 @@
 <img align="right" width="380" src="https://github-readme-activity-graph.vercel.app/graph?username=mosaddik-dev&bg_color=00000000&color=a5b4fc&line=6366f1&point=e0dff1&area=true&area_color=6366f1&hide_border=true&custom_title=Commit%20activity&radius=8" alt="Commit activity graph" />
 
 - 🤖 **AI & automation engineer** at **Wix Squad**: I add AI to the websites businesses already have and automate the work their teams repeat (forms, leads, orders, customer questions)
-- 🧰 I build **[free tools](https://tools.mosaddik.dev)**: screen recorder, SEO checker, BG remover, offline Bengali voice typing and more
+- 🧰 I build **[free tools](https://mosaddik.dev/tools)**: screen recorder, SEO checker, BG remover, offline Bengali voice typing and more
+- 📚 I publish **[free programming books in Bangla](https://mosaddik.dev/boi)**
 - 🌱 Exploring web security, AI agents and automation
 - ✍️ I write at **[mosaddik.dev](https://mosaddik.dev)**
 
@@ -39,7 +40,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🗣️ [Bolo](https://bolo.mosaddik.dev)
+### 🗣️ [Bolo](https://mosaddik.dev/tools/bolo)
 Speak Bengali and it types for you, fully offline. Press a hotkey and talk. Works on Linux and in the browser.
 
 `Linux` `Speech-to-text` `Offline AI`
@@ -98,6 +99,29 @@ A collection of skills for Claude agents.
 
 <div align="center">
 
+## 📚 Free programming books in Bangla
+
+50+ books in easy Bangla on programming, AI, databases, DevOps and more, free to read online. In the coding books you can run the code as you read.
+
+[![All books](https://www.shieldcn.dev/badge/All_books-mosaddik.dev%2Fboi-6366f1.svg?logo=ri%3ALuLink&variant=branded&size=sm)](https://mosaddik.dev/boi)
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/boi/python"><b>Python</b></a><br/><sub>From the first line of code</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/boi/javascript"><b>JavaScript</b></a><br/><sub>From zero to a working shop page</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/boi/react"><b>React</b></a><br/><sub>With TypeScript and Vite</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/boi/git-github"><b>Git &amp; GitHub</b></a><br/><sub>Commits, branches and pull requests</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/boi/docker"><b>Docker</b></a><br/><sub>Dockerfile, Compose and deploy</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/boi/dsa"><b>DSA</b></a><br/><sub>From arrays to graphs, DP and interviews</sub></td>
+</tr>
+</table>
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6e40c9,100:6366f1&height=3" />
+
+
 ## 🧰 Free tools I've built
 
 <div align="center">
@@ -105,50 +129,50 @@ A collection of skills for Claude agents.
 **Free tools** for everyday jobs: no ads, no sign-up, most run right in your browser.<br/>
 🔒 The source code is private, but every tool is live. Click any one to try it.
 
-[![All tools](https://www.shieldcn.dev/badge/All_tools-tools.mosaddik.dev-6366f1.svg?logo=ri%3ALuLink&variant=branded&size=sm)](https://tools.mosaddik.dev)
+[![All tools](https://www.shieldcn.dev/badge/All_tools-mosaddik.dev%2Ftools-6366f1.svg?logo=ri%3ALuLink&variant=branded&size=sm)](https://mosaddik.dev/tools)
 
 </div>
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://record.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/record.svg" width="44" height="44" alt="AI Screen Recorder logo" /></a><br/><a href="https://record.mosaddik.dev"><b>AI Screen Recorder</b></a><br/><sub>Record screen, camera and mic, auto-zoom, trim, export MP4</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://seo.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/seo.svg" width="44" height="44" alt="SEO Checker logo" /></a><br/><a href="https://seo.mosaddik.dev"><b>SEO Checker</b></a><br/><sub>SEO issues with fixes, speed, DNS, SSL and hosting of any site</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://bg-remover.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/bg-remover.svg" width="44" height="44" alt="BG Remover logo" /></a><br/><a href="https://bg-remover.mosaddik.dev"><b>BG Remover</b></a><br/><sub>Remove photo backgrounds, up to 50 at once, full resolution</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/record"><img src="https://mosaddik.dev/img/tools/record.svg" width="44" height="44" alt="AI Screen Recorder logo" /></a><br/><a href="https://mosaddik.dev/tools/record"><b>AI Screen Recorder</b></a><br/><sub>Record screen, camera and mic, auto-zoom, trim, export MP4</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/seo"><img src="https://mosaddik.dev/img/tools/seo.svg" width="44" height="44" alt="SEO Checker logo" /></a><br/><a href="https://mosaddik.dev/tools/seo"><b>SEO Checker</b></a><br/><sub>SEO issues with fixes, speed, DNS, SSL and hosting of any site</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/bg-remover"><img src="https://mosaddik.dev/img/tools/bg-remover.svg" width="44" height="44" alt="BG Remover logo" /></a><br/><a href="https://mosaddik.dev/tools/bg-remover"><b>BG Remover</b></a><br/><sub>Remove photo backgrounds, up to 50 at once, full resolution</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://ai-visualizer.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/ai-visualizer.svg" width="44" height="44" alt="AI Visualizer logo" /></a><br/><a href="https://ai-visualizer.mosaddik.dev"><b>AI Visualizer</b></a><br/><sub>Watch a prompt become tokens, attention and a reply</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://focus.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/focus.svg" width="44" height="44" alt="Focus logo" /></a><br/><a href="https://focus.mosaddik.dev"><b>Focus</b></a><br/><sub>Rain, café and white-noise sounds with a sleep timer</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://bolo.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/bolo.svg" width="44" height="44" alt="Bolo logo" /></a><br/><a href="https://bolo.mosaddik.dev"><b>Bolo</b></a><br/><sub>Speak Bengali and it types for you, fully offline</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/ai-visualizer"><img src="https://mosaddik.dev/img/tools/ai-visualizer.svg" width="44" height="44" alt="AI Visualizer logo" /></a><br/><a href="https://mosaddik.dev/tools/ai-visualizer"><b>AI Visualizer</b></a><br/><sub>Watch a prompt become tokens, attention and a reply</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/focus"><img src="https://mosaddik.dev/img/tools/focus.svg" width="44" height="44" alt="Focus logo" /></a><br/><a href="https://mosaddik.dev/tools/focus"><b>Focus</b></a><br/><sub>Rain, café and white-noise sounds with a sleep timer</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/bolo"><img src="https://mosaddik.dev/img/tools/bolo.svg" width="44" height="44" alt="Bolo logo" /></a><br/><a href="https://mosaddik.dev/tools/bolo"><b>Bolo</b></a><br/><sub>Speak Bengali and it types for you, fully offline</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://bujhi.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/bujhi.svg" width="44" height="44" alt="Bujhi logo" /></a><br/><a href="https://bujhi.mosaddik.dev"><b>Bujhi</b></a><br/><sub>Translate English ⇄ Bangla in place on any site</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://compress.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/compress.svg" width="44" height="44" alt="Image Compressor logo" /></a><br/><a href="https://compress.mosaddik.dev"><b>Image Compressor</b></a><br/><sub>Compress, resize and convert many photos at once</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://enhance.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/enhance.svg" width="44" height="44" alt="Image Enhancer logo" /></a><br/><a href="https://enhance.mosaddik.dev"><b>Image Enhancer</b></a><br/><sub>AI upscale 2× or 4× and one-tap photo fixes</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/bujhi"><img src="https://mosaddik.dev/img/tools/bujhi.svg" width="44" height="44" alt="Bujhi logo" /></a><br/><a href="https://mosaddik.dev/tools/bujhi"><b>Bujhi</b></a><br/><sub>Translate English ⇄ Bangla in place on any site</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/compress"><img src="https://mosaddik.dev/img/tools/compress.svg" width="44" height="44" alt="Image Compressor logo" /></a><br/><a href="https://mosaddik.dev/tools/compress"><b>Image Compressor</b></a><br/><sub>Compress, resize and convert many photos at once</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/enhance"><img src="https://mosaddik.dev/img/tools/enhance.svg" width="44" height="44" alt="Image Enhancer logo" /></a><br/><a href="https://mosaddik.dev/tools/enhance"><b>Image Enhancer</b></a><br/><sub>AI upscale 2× or 4× and one-tap photo fixes</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://qr.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/qr.svg" width="44" height="44" alt="QR Code Generator logo" /></a><br/><a href="https://qr.mosaddik.dev"><b>QR Code Generator</b></a><br/><sub>QR codes with your logo and colours that never expire</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://json.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/json.svg" width="44" height="44" alt="JSON Formatter logo" /></a><br/><a href="https://json.mosaddik.dev"><b>JSON Formatter</b></a><br/><sub>Format, validate, browse and convert JSON</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://password.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/password.svg" width="44" height="44" alt="Password Generator logo" /></a><br/><a href="https://password.mosaddik.dev"><b>Password Generator</b></a><br/><sub>Strong passwords and passphrases with a strength meter</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/qr"><img src="https://mosaddik.dev/img/tools/qr.svg" width="44" height="44" alt="QR Code Generator logo" /></a><br/><a href="https://mosaddik.dev/tools/qr"><b>QR Code Generator</b></a><br/><sub>QR codes with your logo and colours that never expire</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/json"><img src="https://mosaddik.dev/img/tools/json.svg" width="44" height="44" alt="JSON Formatter logo" /></a><br/><a href="https://mosaddik.dev/tools/json"><b>JSON Formatter</b></a><br/><sub>Format, validate, browse and convert JSON</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/password"><img src="https://mosaddik.dev/img/tools/password.svg" width="44" height="44" alt="Password Generator logo" /></a><br/><a href="https://mosaddik.dev/tools/password"><b>Password Generator</b></a><br/><sub>Strong passwords and passphrases with a strength meter</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://favicon.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/favicon.svg" width="44" height="44" alt="Favicon Generator logo" /></a><br/><a href="https://favicon.mosaddik.dev"><b>Favicon Generator</b></a><br/><sub>Every favicon and app icon size from one image</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://og.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/og.svg" width="44" height="44" alt="Link Preview Checker logo" /></a><br/><a href="https://og.mosaddik.dev"><b>Link Preview Checker</b></a><br/><sub>See how a link looks on X, LinkedIn and WhatsApp</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://crop.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/crop.svg" width="44" height="44" alt="Image Cropper logo" /></a><br/><a href="https://crop.mosaddik.dev"><b>Image Cropper</b></a><br/><sub>Crop to exact sizes for social media and passport photos</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/favicon"><img src="https://mosaddik.dev/img/tools/favicon.svg" width="44" height="44" alt="Favicon Generator logo" /></a><br/><a href="https://mosaddik.dev/tools/favicon"><b>Favicon Generator</b></a><br/><sub>Every favicon and app icon size from one image</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/og"><img src="https://mosaddik.dev/img/tools/og.svg" width="44" height="44" alt="Link Preview Checker logo" /></a><br/><a href="https://mosaddik.dev/tools/og"><b>Link Preview Checker</b></a><br/><sub>See how a link looks on X, LinkedIn and WhatsApp</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/crop"><img src="https://mosaddik.dev/img/tools/crop.svg" width="44" height="44" alt="Image Cropper logo" /></a><br/><a href="https://mosaddik.dev/tools/crop"><b>Image Cropper</b></a><br/><sub>Crop to exact sizes for social media and passport photos</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://shots.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/shots.svg" width="44" height="44" alt="Screenshot Beautifier logo" /></a><br/><a href="https://shots.mosaddik.dev"><b>Screenshot Beautifier</b></a><br/><sub>Screenshots on a background with a window frame</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://pomo.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/pomo.svg" width="44" height="44" alt="Pomodoro Timer logo" /></a><br/><a href="https://pomo.mosaddik.dev"><b>Pomodoro Timer</b></a><br/><sub>Focus sessions with a task list and daily stats</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://dates.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/dates.svg" width="44" height="44" alt="Age & Date Calculator logo" /></a><br/><a href="https://dates.mosaddik.dev"><b>Age & Date Calculator</b></a><br/><sub>Exact age, days between dates and business days</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/shots"><img src="https://mosaddik.dev/img/tools/shots.svg" width="44" height="44" alt="Screenshot Beautifier logo" /></a><br/><a href="https://mosaddik.dev/tools/shots"><b>Screenshot Beautifier</b></a><br/><sub>Screenshots on a background with a window frame</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/pomo"><img src="https://mosaddik.dev/img/tools/pomo.svg" width="44" height="44" alt="Pomodoro Timer logo" /></a><br/><a href="https://mosaddik.dev/tools/pomo"><b>Pomodoro Timer</b></a><br/><sub>Focus sessions with a task list and daily stats</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/dates"><img src="https://mosaddik.dev/img/tools/dates.svg" width="44" height="44" alt="Age & Date Calculator logo" /></a><br/><a href="https://mosaddik.dev/tools/dates"><b>Age & Date Calculator</b></a><br/><sub>Exact age, days between dates and business days</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://mock.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/mock.svg" width="44" height="44" alt="Fake Data Generator logo" /></a><br/><a href="https://mock.mosaddik.dev"><b>Fake Data Generator</b></a><br/><sub>Test data as JSON, CSV or SQL, incl. Bangladeshi names</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://invoice.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/invoice.svg" width="44" height="44" alt="Invoice Maker logo" /></a><br/><a href="https://invoice.mosaddik.dev"><b>Invoice Maker</b></a><br/><sub>Clean PDF invoices, amount in words in English and Bangla</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://ocr.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/ocr.svg" width="44" height="44" alt="Image to Text logo" /></a><br/><a href="https://ocr.mosaddik.dev"><b>Image to Text</b></a><br/><sub>Copy text from photos and scans, Bangla and English</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/mock"><img src="https://mosaddik.dev/img/tools/mock.svg" width="44" height="44" alt="Fake Data Generator logo" /></a><br/><a href="https://mosaddik.dev/tools/mock"><b>Fake Data Generator</b></a><br/><sub>Test data as JSON, CSV or SQL, incl. Bangladeshi names</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/invoice"><img src="https://mosaddik.dev/img/tools/invoice.svg" width="44" height="44" alt="Invoice Maker logo" /></a><br/><a href="https://mosaddik.dev/tools/invoice"><b>Invoice Maker</b></a><br/><sub>Clean PDF invoices, amount in words in English and Bangla</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/ocr"><img src="https://mosaddik.dev/img/tools/ocr.svg" width="44" height="44" alt="Image to Text logo" /></a><br/><a href="https://mosaddik.dev/tools/ocr"><b>Image to Text</b></a><br/><sub>Copy text from photos and scans, Bangla and English</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://color.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/color.svg" width="44" height="44" alt="Color Toolkit logo" /></a><br/><a href="https://color.mosaddik.dev"><b>Color Toolkit</b></a><br/><sub>Palettes, contrast checks and colour conversion</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://time.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/time.svg" width="44" height="44" alt="Time Zone Planner logo" /></a><br/><a href="https://time.mosaddik.dev"><b>Time Zone Planner</b></a><br/><sub>Working hours across cities, shareable meeting times</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://readme.mosaddik.dev"><img src="https://tools.mosaddik.dev/img/readme.svg" width="44" height="44" alt="README Viewer logo" /></a><br/><a href="https://readme.mosaddik.dev"><b>README Viewer</b></a><br/><sub>Preview any README the way GitHub shows it</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/color"><img src="https://mosaddik.dev/img/tools/color.svg" width="44" height="44" alt="Color Toolkit logo" /></a><br/><a href="https://mosaddik.dev/tools/color"><b>Color Toolkit</b></a><br/><sub>Palettes, contrast checks and colour conversion</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/time"><img src="https://mosaddik.dev/img/tools/time.svg" width="44" height="44" alt="Time Zone Planner logo" /></a><br/><a href="https://mosaddik.dev/tools/time"><b>Time Zone Planner</b></a><br/><sub>Working hours across cities, shareable meeting times</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://mosaddik.dev/tools/readme"><img src="https://mosaddik.dev/img/tools/readme.svg" width="44" height="44" alt="README Viewer logo" /></a><br/><a href="https://mosaddik.dev/tools/readme"><b>README Viewer</b></a><br/><sub>Preview any README the way GitHub shows it</sub></td>
 </tr>
 </table>
 
